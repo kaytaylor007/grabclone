@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "now": "^21.0.1",
+    "pusher": "^5.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
